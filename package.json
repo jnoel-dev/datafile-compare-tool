@@ -5,7 +5,7 @@
   "scripts": {
     "typecheck": "tsc --noEmit",
     "dev": "next dev --port 3000 --turbopack",
-    "build": "npm run clean:compiled-js && next build",
+    "build": "next build",
     "start": "next start",
     "lint": "next lint",
     "prepare": "husky"
@@ -23,6 +23,7 @@
     "@fontsource/roboto": "^5.2.6",
     "@mui/icons-material": "^7.2.0",
     "@mui/material": "^7.2.0",
+    "@mui/material-nextjs": "^7.3.6",
     "@react-three/drei": "^10.0.4",
     "@react-three/fiber": "^9.1.0",
     "lz-string": "^1.5.0",

@@ -1,10 +1,9 @@
-import ComparePage from "@/components/comparePage/ComparePage";
+import Homepage from "@/components/homepage/Homepage";
 
 export default function Root() {
   return (
     <>
-   
-    <ComparePage/>
+    <Homepage/>
     
     </>
   );
