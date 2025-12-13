@@ -596,7 +596,7 @@ return (
                   }}
                 >
                   <Typography variant="subtitle1" fontWeight={600}>
-                    Deployable differences (by type + ID)
+                    Deployable differences
                   </Typography>
                 </Box>
 
